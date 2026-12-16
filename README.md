@@ -41,7 +41,7 @@ Healthcare providers and hospital administrators need clear visibility into bill
 
 ## Dashboard Preview
 
-![Healthcare & Medical Billing Dashboard]([dashboard_preview.png]()
+![Healthcare & Medical Billing Dashboard](https://github.com/Vishnu031224/medical_billing_analysis/blob/main/medical_billing_preview.png)
 
 ---
 
