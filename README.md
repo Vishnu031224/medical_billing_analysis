@@ -9,8 +9,8 @@ Healthcare providers and hospital administrators need clear visibility into bill
 
 ## Repository Structure
 * `healthcare_dashboard.pbix` — Interactive Power BI report file containing the data model, DAX measures, and multi-page visualizations.
-* `healthcare_dataset.csv` — Source dataset covering patient visits, medical conditions, admission types, billing amounts, and insurance providers.
-* `dashboard_preview.png` — High-resolution preview of the main Power BI report canvas.
+* `healthcare_provide_dataset.zip` — Source dataset covering patient visits, medical conditions, admission types, billing amounts, and insurance providers.
+* `medical_billing_preview.png` — High-resolution preview of the main Power BI report canvas.
 
 ---
 
